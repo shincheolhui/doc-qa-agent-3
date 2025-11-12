@@ -1,0 +1,22 @@
+# Python venv
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# 환경변수
+.env
+.env.*
+
+# 앱 데이터
+storage/docs/
+storage/indexes/
+storage/metadata.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# === 기타 ===
+*.pdf
